@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Student Profile</title>
+</head>
+<body>
+
+<script>
+/*
+This program creates my personal student profile using JavaScript.
+It displays my name, age, and course.
+It also checks my legal age, displays my favorite subjects,
+and shows a personalized greeting message.
+*/
+
+// 1. Display a welcome message
+alert("Hello,World!");  
+
+// 2. Declare variables for my personal information
+  const name = "Ashley Mars O. Demagnaong";
+  let age = 18
+
+// 3. Create an object containing my student information
+  const student = {
+    name: name,
+    age: age,
+    course: "Bachelor of Science in Information Technology"
+ };
+
+// 4. Create an array containing my favorite subjects
+  const subjects = [
+    "Fundamentals of Programming",
+    "Discrete Structures",
+    "Introduction to Computing" 
+  ];
+
+// 5. Display my name, age, and course on the webpage
+  document.body.insertAdjacentHTML("beforeend",
+    `<p>Hi, I am ${student.name}, ${student.age} years old , currently taking ${student.course}.</p>`
+  );
+
+// 6. Check if I am 18 years old or above
+  if (age >= 18) {
+    document.body.insertAdjacentHTML("beforeend", "<p>You are in legal age.</p>");
+  } else {
+    document.body.insertAdjacentHTML("beforeend", "<p>You are not in legal age.</p>");  
+  }
+
+// 7. Display the heading for my favorite subjects
+  document.body.insertAdjacentHTML(
+   "beforeend",
+   "<h2>My Favorite subjects</h2>"
+  );
+  
+// Use a for loop to display all my favorite subjects
+  for (let i = 0; i < subjects.length; i++) {
+    document.body.insertAdjacentHTML("beforeend", "<p>" + subjects[i] + "</p>");
+}
+
+
+// 8. Display the first subject in the console
+  console.log(subjects[0]);
+
+
+// Create a function that returns a personalized greeting
+  function greet() {
+    return `Hello, ${student.name}! Welcome to your student profile.`;
+}
+  
+
+
+// Bonus: Display the greeting message returned by the function
+  document.body.insertAdjacentHTML("beforeend", "<p>" + greet() + "</p>");
+
+</script>
+
+</body>
+</html>
+
+  
+  
+
+
+  
+  
+  
+
+
+
+
+
