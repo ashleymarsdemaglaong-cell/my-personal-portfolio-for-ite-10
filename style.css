@@ -1,0 +1,577 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(
+            rgba(18, 6, 9, 0.35),
+            rgba(18, 6, 9, 0.35)
+        ),
+        url("bg2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+/* NAVIGATION */
+
+header {
+    background: rgba(25, 5, 12, 0.97);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #632037;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #e5a0b0;
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e05a78;
+}
+
+/* HOME */
+
+#home {
+    
+    min-height: 550px;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* PROFILE */
+
+.profile-picture img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #a83250;
+    box-shadow: 0 0 25px #a83250;
+    transition: 0.4s;
+}
+
+.profile-picture img:hover {
+    transform: scale(1.06);
+}
+
+/* INTRO */
+
+.intro {
+    max-width: 500px;
+}
+
+.intro h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.intro h3 {
+    color: #e5a0b0;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #e8d5da;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.hero-btn,
+.view-btn,
+.download-btn,
+.intro button {
+    display: inline-block;
+    background: #8f1d3c;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #c45a75;
+    transition: 0.3s;
+    cursor: pointer;
+    margin: 5px 3px;
+}
+
+.hero-btn:hover,
+.view-btn:hover,
+.download-btn:hover,
+.intro button:hover {
+    background: #bd3459;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #8f1d3c;
+}
+
+
+/* ABOUT ME DESIGN */
+
+#about {
+    padding: 100px 10%;
+    text-align: center;
+    background: transparent;
+}
+
+#about h2 {
+    color: #ff8eaf;
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.about-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px 40px;
+
+    background: rgba(55, 8, 25, 0.75);
+    border: 1px solid rgba(255, 120, 160, 0.4);
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(12px);
+
+    transition: 0.4s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-7px);
+    border-color: #ff8eaf;
+    box-shadow: 0 10px 30px rgba(255, 80, 130, 0.2);
+}
+
+.about-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.about-card h3 {
+    color: #ff8eaf;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.about-card p {
+    color: #eee;
+    font-size: 17px;
+    line-height: 2;
+    text-align: center;
+}
+
+
+
+
+/* PROJECTS */
+
+#projects {
+    padding: 80px 8%;
+    text-align: center;
+    background: transparent;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.project-card {
+    background: linear-gradient(
+        145deg,
+        #32101c,
+        #1d0a11
+    );
+
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #632037;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #d14c70;
+    box-shadow: 0 8px 25px rgba(168,50,80,0.25);
+}
+
+.project-card h3 {
+    color: #f0b3c1;
+    margin-bottom: 20px;
+    font-size: 19px;
+}
+
+.project-card h5 {
+    color: #e5a0b0;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+/* CONTACT ME DESIGN */
+
+#contact {
+    padding: 90px 10%;
+    text-align: center;
+    background: transparent;
+}
+
+#contact h2 {
+    color: #ff8eaf;
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.contact-card {
+    max-width: 700px;
+    margin: auto;
+    padding: 45px 30px;
+
+    background: rgba(55, 8, 25, 0.8);
+    border: 1px solid rgba(255, 120, 160, 0.5);
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(12px);
+
+    transition: 0.4s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+    border-color: #ff8eaf;
+    box-shadow: 0 10px 30px rgba(255, 80, 130, 0.2);
+}
+
+.contact-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.contact-card h3 {
+    color: #ff8eaf;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.contact-card p {
+    color: #eee;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.email-btn {
+    display: inline-block;
+    background: #8f1d3c;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    border: 1px solid #c45a75;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.email-btn:hover {
+    background: #bd3459;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(255, 80, 130, 0.3);
+}
+
+.contact-card .thank-you {
+    margin-top: 30px;
+    margin-bottom: 0;
+    color: #ffb6c8;
+    font-style: italic;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #0b0306;
+    padding: 20px;
+    text-align: center;
+    color: #c99aa7;
+    border-top: 1px solid #632037;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    header h2 {
+        font-size: 17px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    #home {
+        padding: 60px 6%;
+    }
+
+    .home-content {
+        text-align: center;
+        gap: 30px;
+    }
+
+    .profile-picture img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .intro h1 {
+        font-size: 27px;
+    }
+
+    .intro h3 {
+        font-size: 17px;
+    }
+
+    #about h2,
+    #projects h2,
+    #contact h2 {
+        font-size: 27px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* HOBBIES SECTION */
+
+#hobbies {
+    padding: 100px 10%;
+    text-align: center;
+    background: transparent;
+}
+
+#hobbies h2 {
+    font-size: 38px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hobbies-subtitle {
+    color: #ccc;
+    margin-bottom: 50px;
+    font-size: 16px;
+}
+
+/* HOBBIES CONTAINER */
+
+.hobbies-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* FANCY HOBBY CARDS */
+
+.hobby-card {
+    position: relative;
+    background: rgba(75, 15, 35, 0.55);
+    border: 1px solid rgba(190, 70, 110, 0.5);
+    border-radius: 20px;
+    padding: 40px 30px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+    transition: all 0.4s ease;
+}
+
+
+/* HOBBIES SPACING IMPROVEMENT */
+
+.hobbies-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 30px;
+    row-gap: 35px;
+    margin-top: 40px;
+}
+
+.hobby-card {
+    padding: 40px 30px;
+    margin-bottom: 5px;
+
+    background: rgba(75, 15, 35, 0.75);
+    border: 1px solid rgba(190, 70, 110, 0.6);
+    border-radius: 22px;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+    transition: 0.4s ease;
+}
+
+.hobby-icon {
+    width: 85px;
+    height: 85px;
+
+    margin: 0 auto 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+
+    background: rgba(180, 45, 85, 0.3);
+    border: 1px solid rgba(255, 130, 165, 0.5);
+    border-radius: 22px;
+}
+
+.hobby-card h3 {
+    color: #ff8eaf;
+    font-size: 21px;
+    margin-bottom: 22px;
+    line-height: 1.5;
+}
+
+.hobby-card p {
+    color: #eee;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* HOBBY CARD HOVER */
+
+.hobby-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b9d;
+    box-shadow: 0 8px 25px rgba(255, 80, 130, 0.25);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .hobbies-container {
+        grid-template-columns: 1fr;
+        row-gap: 28px;
+    }
+
+    .hobby-card {
+        padding: 35px 25px;
+    }
+}
+
+
+/* GENERAL FONT */
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* SECTION HEADINGS */
+
+#about h2,
+#hobbies h2,
+#projects h2,
+#contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+/* MAIN INTRODUCTION */
+
+.intro h1 {
+    font-family: 'Playfair Display', serif;
+}
+
+
+
+.search-box {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.search-box input {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px 18px;
+    border: 1px solid #800020;
+    border-radius: 25px;
+    background: #2b1018;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box input::placeholder {
+    color: #ccc;
+}
+
+.search-box input:focus {
+    border-color: #ffb6c1;
+    box-shadow: 0 0 10px #800020;
+}
