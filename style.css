@@ -517,7 +517,7 @@ footer {
     box-shadow: 0 8px 25px rgba(255, 80, 130, 0.25);
 }
 
-/* Mobile */
+/* Mobile Responsive for Hobbies Container and hobby card */
 
 @media (max-width: 600px) {
 
